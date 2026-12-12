@@ -26,6 +26,7 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {ogImage && <meta property="og:image" content={ogImage} />}
     <meta name="theme-color" content="#1E2536" />
     <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />
     <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
@@ -33,7 +34,6 @@ const nav = [
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="application/rss+xml" title="Shivane Dadi" href="/rss.xml" />
-    {ogImage && <meta property="og:image" content={ogImage} />}
   </head>
   <body class={bare ? 'is-bare' : undefined}>
     {bare ? (
