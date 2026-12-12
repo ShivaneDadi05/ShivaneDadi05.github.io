@@ -34,7 +34,6 @@
   --space-5: 5rem;
 
   /* Layout */
-  --measure: 34rem;      /* max width of a paragraph */
   --page-max: 62rem;     /* max width of the page shell */
 }
 
@@ -71,7 +70,6 @@ h1, h2, h3 { font-weight: 500; line-height: 1.25; }
 h1 { font-size: var(--size-display); margin: 0 0 var(--space-1); }
 h2 { font-size: var(--size-h2); margin: var(--space-3) 0 var(--space-1); }
 
-p { max-width: var(--measure); }
 
 em { color: var(--terracotta); }
 
@@ -222,7 +220,7 @@ border-radius: 2px; /* same soft edge as art images */
    NAV / FOOTER
    ============================================================ */
 .topbar { display: flex; justify-content: space-between; align-items: baseline;
-          margin-bottom: var(--space-4); }
+        margin-bottom: var(--space-3); }
 .topbar .home { font-size: 1.05rem; border: 0; }
 .topbar nav { display: flex; gap: var(--space-2); font-family: var(--font-sans);
               font-size: var(--size-small); }
@@ -232,7 +230,6 @@ footer { margin-top: var(--space-5); padding-top: var(--space-2);
 /* ============================================================
    PROSE (blog posts)
    ============================================================ */
-.prose { max-width: var(--measure); }
 .prose img { max-width: 100%; height: auto; }
 .prose pre { background: var(--paper-tint); padding: var(--space-2);
              border-radius: 3px; overflow-x: auto; font-size: var(--size-small); }
